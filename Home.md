@@ -1,4 +1,4 @@
-# Welcome to the FIFA-23-CM-Cheat-Table wiki!
+# Welcome to the FIFA 23 CM Cheat Table wiki!
 
 - [Changes in latest version of the tool](https://raw.githubusercontent.com/xAranaktu/FIFA-23-CM-Cheat-Table/main/changelog.txt)
 - [FIFA 23 Live Editor & Cheat Table Development Board](https://bit.ly/F23-LE-CT-DEV-BOARD)
