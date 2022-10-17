@@ -9,3 +9,6 @@
   * [Editing Player Name](https://github.com/xAranaktu/FIFA-23-CM-Cheat-Table/wiki/Editing-player-name)
   * [Changing Player Head Model](https://github.com/xAranaktu/FIFA-23-CM-Cheat-Table/wiki/Changing-Player-Head-Model)
   * [Changing Manager Head Model](https://github.com/xAranaktu/FIFA-23-CM-Cheat-Table/wiki/Changing-Manager-Head-Model)
+  * Player Career
+    * [999 Skill Points](https://github.com/xAranaktu/FIFA-23-CM-Cheat-Table/wiki/999-Skill-Points)
+    * [Creating Transfer Offer](https://github.com/xAranaktu/FIFA-23-CM-Cheat-Table/wiki/Player-Career-Transfer-Offer)
