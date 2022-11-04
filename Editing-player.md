@@ -7,8 +7,8 @@ For player career check -> [Editing player in player career mode](#editing-playe
 If you want to edit squad file check -> [Editing squad file](#editing-squad-file)
 
 Other tutorials related to player editing:
-  * [Editing Player Age](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Editing-Player-Age)
-  * [Changing Player Head Model](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/Changing-Player-Head-Model)
+  * [Editing Player Age](https://github.com/xAranaktu/FIFA-23-CM-Cheat-Table/wiki/Editing-Player-Age)
+  * [Changing Player Head Model](https://github.com/xAranaktu/FIFA-23-CM-Cheat-Table/wiki/Changing-Player-Head-Model)
 
 Video Tutorial:
 - [here](https://youtu.be/V7LudmSLXJc)
@@ -99,7 +99,7 @@ In real player career mode everything should work pretty much the same as in man
 In created player career, well...
 
 Because of the "Player Growth" tree you can't edit the attributes as you like.
-The "enter Edit Pro" trick doesn't work this year, so, the only way to edit created player is to use the [999 skill points](https://github.com/xAranaktu/FIFA-22-CM-Cheat-Table/wiki/999-Skill-Points) cheat or boost the exp received from training with this script:
+The "enter Edit Pro" trick doesn't work this year, so, the only way to edit created player is to use the [999 skill points](https://github.com/xAranaktu/FIFA-23-CM-Cheat-Table/wiki/999-Skill-Points) cheat or boost the exp received from training with this script:
 
 ![](https://i.imgur.com/Fr9Shp6.png)
 

@@ -1,6 +1,6 @@
 In this example I'll change head model of one of my player from youth academy to Messi. 
 
-You can find the IDs in [FIFA 22 IDs sheet](https://docs.google.com/spreadsheets/d/12A4UR9nBNTZw4Z8mW54pSkl4NpVvSOr04v4FABk0-DE/edit#gid=0) in "Head Models" tab.
+You can find the IDs in [FIFA 23 IDs sheet](https://bit.ly/FIFA-23-IDs) in "Head Models" tab.
 ![](https://i.imgur.com/1ZSwVvt.png)
 
 # Editing player head model through GUI
@@ -9,7 +9,7 @@ You can find the IDs in [FIFA 22 IDs sheet](https://docs.google.com/spreadsheets
 2. In Cheat Table in GUI click on "Players Editor" button and wait until it will load player data
 ![](https://i.imgur.com/dNL1BPH.png)
 3. To change player head model we need to change Has High Quality Head to YES, Head Class Code to 0, Head Asset ID to ID you want to use. Also, color of the head model can't be changed, so you may need to edit "Skin Color". All these fields are located in "Appearance" tab.
-For IDs check [FIFA 22 IDs sheet](https://docs.google.com/spreadsheets/d/12A4UR9nBNTZw4Z8mW54pSkl4NpVvSOr04v4FABk0-DE/edit#gid=0). Copy the value from "Head ID" column, put it in "Head Asset ID" in Cheat Table GUI and press "Apply Changes" to save it.
+For IDs check [FIFA 23 IDs sheet](https://bit.ly/FIFA-23-IDs). Copy the value from "Head ID" column, put it in "Head Asset ID" in Cheat Table GUI and press "Apply Changes" to save it.
 ![](https://i.imgur.com/nsHkO5C.png)
 4. Exit and enter squad hub again to see the changes
 ![](https://i.imgur.com/J3ebIuu.jpg)
@@ -21,7 +21,7 @@ For IDs check [FIFA 22 IDs sheet](https://docs.google.com/spreadsheets/d/12A4UR9
 2. In Cheat Engine navigate to "FIFA Database Tables" -> "Players Table" -> "Appearance"
 ![](https://i.imgur.com/uazQ4eP.png)
 3. To change player head model we need to change hashighqualityhead to YES, headclasscode to 0, headassetid to the ID you want to use. Also, color of the head model can't be changed, so you may need to edit skintonecode
-You can find the ID in [FIFA 22 IDs sheet](https://docs.google.com/spreadsheets/d/12A4UR9nBNTZw4Z8mW54pSkl4NpVvSOr04v4FABk0-DE/edit#gid=0). Copy the value from "Head ID" column, put it in headassetid.
+You can find the ID in [FIFA 23 IDs sheet](https://bit.ly/FIFA-23-IDs). Copy the value from "Head ID" column, put it in headassetid.
 ![](https://i.imgur.com/SagfsNw.png)
 4. Exit and enter squad hub again to see the changes
 ![](https://i.imgur.com/J3ebIuu.jpg)
