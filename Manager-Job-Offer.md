@@ -8,8 +8,6 @@ Video Tutorial -> [Here](https://www.youtube.com/watch?v=msWiMmMOsx4)
 
 # Job from any club
 
-0. Exit Career Mode if you are in it.
-
 1. In Cheat Table activate "Job Offers" -> "Club Team"
 
 ![](https://i.imgur.com/RHi8rxJ.png)
@@ -31,8 +29,6 @@ Video Tutorial -> [Here](https://www.youtube.com/watch?v=msWiMmMOsx4)
 ![](https://i.imgur.com/rVItP3N.png)
 
 # Job from any national team
-
-0. Exit Career Mode if you are in it.
 
 1. In Cheat Table activate "Job Offers" -> "National Team"
 
