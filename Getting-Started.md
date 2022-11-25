@@ -8,7 +8,7 @@ Before you start using it, I'd recommend you to make a __backup of your current 
 
 # Video Tutorial
 
-Video version of this guide is available [here](https://youtu.be/PMIY68Gp8xw)
+Video version of this guide is available [here](https://youtu.be/y6Hx526Tnfs)
 
 
 # Installing Cheat Engine
